@@ -14,7 +14,7 @@ This project provides an automated pipeline using a **Random Forest** multi-clas
 
 
 1. **Data Preparation (0_dataFiltering.ipynb):**
-* Filted and aggregate landings at the **fishing trip level** (`YYYYMMDD_vessel`).
+* Filter and aggregate landings at the **fishing trip level** (`YYYYMMDD_vessel`).
 * Retain taxa contributing to **95% of cumulative landed weight** (159 dominant taxa) to filter background noise.
 * Transpose data to fit the Random Forest model.
 
